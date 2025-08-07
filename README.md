@@ -1,6 +1,6 @@
 # Spotify MCP Server
 
-A Model Co## Architecture
+A Model Context Protocol (MCP) server that provides Spotify integration with OAuth authorization flow based on the [Model Context Protocol specification](https://modelcontextprotocol.io/specification/draft/basic/authorization).
 
 ### Files
 
