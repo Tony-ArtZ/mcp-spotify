@@ -24,6 +24,12 @@ export const auth = betterAuth({
       redirectURI: "http://127.0.0.1:3000/api/auth/callback/spotify",
       clientId: process.env.SPOTIFY_CLIENT_ID!,
       clientSecret: process.env.SPOTIFY_CLIENT_SECRET!,
+      scope: [
+        "user-read-email",
+        "user-read-private",
+        "user-read-currently-playing",
+        "user-modify-playback-state",
+      ],
     },
   },
   plugins: [
